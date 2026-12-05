@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Project Inquiry | Loftus Engineering</title>
+  <meta name="description" content="Contact Loftus Engineering in Crownsville, MD at (443) 598-6970 for commercial site development and underground commercial utility conduit." />
+  <link rel="canonical" href="https://loftuseng.com/contact.html" />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="Loftus Engineering Home">
+        <span class="brand-logo-wrap">
+          <img class="brand-logo-img" src="Loftus_Logo.png" alt="Loftus Engineering Logo" />
+        </span>
+        <span class="brand-text-group">
+          <span class="brand-name">Loftus Engineering</span>
+          <span class="brand-sub">Crownsville, MD // Commercial Infrastructure</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Main Navigation">
+        <ul class="nav-links" id="primary-nav-links">
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="control-btn" id="theme-toggle" aria-label="Switch theme">Light Mode</button>
+        <button type="button" class="control-btn mobile-menu-btn" id="mobile-nav-toggle" aria-expanded="false" aria-controls="primary-nav-links">☰ Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">Direct Dispatch &amp; Pre-Construction</span>
+        <h1 class="hero-title">Initiate a Commercial Project Consultation</h1>
+        <p class="hero-lead">
+          Reach our Crownsville, Maryland engineering desk directly by phone, or compile a structured commercial scope brief below for rapid review.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <!-- Direct Office Details -->
+        <article class="card">
+          <span class="card-index">OFFICE DESK</span>
+          <h2 class="card-title">Loftus Engineering</h2>
+          <p class="card-desc">
+            Direct technical coordination for commercial site development bids, underground utility conduit schedules, and site feasibility reviews.
+          </p>
+          <ul class="spec-list">
+            <li><strong>Direct Phone:</strong> <a href="tel:+14435986970">(443) 598-6970</a></li>
+            <li><strong>Office Location:</strong> Crownsville, MD</li>
+            <li><strong>Website:</strong> loftuseng.com</li>
+            <li><strong>Core Scope:</strong> Commercial Site Development &amp; Underground Utility Conduit</li>
+          </ul>
+          <div class="btn-group" style="margin-top: 0.5rem;">
+            <a class="btn btn-primary" href="tel:+14435986970">Call (443) 598-6970</a>
+          </div>
+        </article>
+
+        <!-- Interactive Commercial Project Brief Generator -->
+        <article class="card">
+          <span class="card-index">SCOPE INTAKE</span>
+          <h2 class="card-title">Compile a Project Scope Brief</h2>
+          <p class="card-desc">
+            Generate a clean, structured project summary you can copy or save before calling our Crownsville desk.
+          </p>
+
+          <form id="loftus-consult-form" class="form-grid">
+            <div class="form-group">
+              <label for="contact-name">Primary Contact Name *</label>
+              <input type="text" id="contact-name" placeholder="Your full name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-company">Company / Firm</label>
+              <input type="text" id="contact-company" placeholder="Developer, GC, or Owner" />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-phone">Direct Callback Phone *</label>
+              <input type="tel" id="contact-phone" placeholder="(443) 555-0100" required />
+            </div>
+
+            <div class="form-group">
+              <label for="site-location">Site City / County *</label>
+              <input type="text" id="site-location" placeholder="e.g., Annapolis / Anne Arundel County, MD" required />
+            </div>
+
+            <div class="form-group">
+              <label for="service-scope">Primary Division</label>
+              <select id="service-scope">
+                <option value="Commercial Site Development">Commercial Site Development</option>
+                <option value="Underground Commercial Utility Conduit">Underground Commercial Utility Conduit</option>
+                <option value="Combined Site Development & Utility Conduit">Combined Site Development &amp; Utility Conduit</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="target-timeline">Target Mobilization Window</label>
+              <select id="target-timeline">
+                <option value="Immediate (0-30 Days)">Immediate (0–30 Days)</option>
+                <option value="Near-Term (1-3 Months)">Near-Term (1–3 Months)</option>
+                <option value="Planning / Bid Stage (3+ Months)">Planning / Bid Stage (3+ Months)</option>
+              </select>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="project-notes">Blueprint, Conduit, or Site Notes</label>
+              <textarea id="project-notes" rows="3" placeholder="Summarize acreage, conduit duct count, utility tie-in requirements, or drawing status..."></textarea>
+            </div>
+
+            <div class="form-group full-width">
+              <button type="submit" class="btn btn-primary">Generate Project Brief</button>
+            </div>
+          </form>
+
+          <div id="brief-output" class="brief-output" aria-live="polite">
+            <span class="card-index">BRIEF READY</span>
+            <pre id="brief-preview" class="brief-pre"></pre>
+            <div class="btn-group">
+              <button type="button" class="btn btn-primary" id="copy-brief-btn">Copy Project Brief</button>
+              <button type="button" class="btn btn-secondary" id="download-brief-btn">Download .txt</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-title">Loftus Engineering</span>
+        <span class="footer-meta">Crownsville, MD &bull; Direct Phone: <a href="tel:+14435986970">(443) 598-6970</a> &bull; loftuseng.com</span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
